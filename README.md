@@ -57,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0073-set-matrix-zeroes](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0075-sort-colors/) | Medium |
 | [0118-pascals-triangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0118-pascals-triangle/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0485-max-consecutive-ones/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
