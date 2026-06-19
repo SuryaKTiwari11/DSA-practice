@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0021-merge-two-sorted-lists) |
+| [0061-rotate-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
@@ -28,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0061-rotate-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0061-rotate-list/) | Medium |
 | [0075-sort-colors](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0075-sort-colors/) | Medium |
 | [0141-linked-list-cycle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
