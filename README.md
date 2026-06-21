@@ -126,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0048-rotate-image](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0050-powx-n/) | Medium |
+| [1344-angle-between-hands-of-a-clock](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1344-angle-between-hands-of-a-clock) |
 ## Tree
 |  |
 | ------- |
