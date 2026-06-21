@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0141-linked-list-cycle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
@@ -61,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0053-maximum-subarray/) | Medium |
