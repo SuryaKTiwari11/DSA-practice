@@ -16,9 +16,9 @@ public:
             if (ans == target)
                 return true;
             else if (ans < target)
-                low++;
+                low = mid+1;
             else
-                high--;
+                high= mid-1;
         }
         return false;
     }
