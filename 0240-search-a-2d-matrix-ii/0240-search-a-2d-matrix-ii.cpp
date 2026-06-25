@@ -6,16 +6,15 @@ public:
 
         int row = 0;
         int col = n - 1;
-
-        while (row < m && col >= 0) {
-            if (matrix[row][col] == target)
+        while (row < m and col >= 0) {
+            int ans = matrix[row][col];
+            if (ans == target)
                 return true;
-            else if (matrix[row][col] > target)
-                col--;
-            else
+            if (ans < target)
                 row++;
+            else
+                col--;
         }
-
         return false;
     }
 };
