@@ -4,20 +4,15 @@ public:
         int n = s.size();
         stack<char> st;
         int counter = 0;
-        int maxi = INT_MIN;
+        int maxi = 0;
 
-        for (int i = 0; i < n; i++) {
-            if (s[i] == '+' or s[i] == '-' or s[i] == '*' or s[i] == '/' or
-                (s[i] >= 0 and s[i] <= 9))
-                continue;
-            else if (s[i] == '(') {
-                st.push('(');
+        for (auto c : s) {
+            if (c == '(')
                 counter++;
-            } else if (!st.empty() and s[i] == ')') {
-                st.pop();
+            else if (c == ')')
                 counter--;
-            }
-            cout << counter << endl;
+            else
+                continue;
             maxi = max(maxi, counter);
         }
         return maxi;
