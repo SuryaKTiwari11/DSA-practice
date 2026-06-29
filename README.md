@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0904-fruit-into-baskets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Linked List
@@ -112,6 +113,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0904-fruit-into-baskets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0994-rotting-oranges](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1732-find-the-highest-altitude/) | Easy |
@@ -249,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0904-fruit-into-baskets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
