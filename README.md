@@ -114,6 +114,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0136-single-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0136-single-number/) | Easy |
 | [0169-majority-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0189-rotate-array/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0283-move-zeroes/) | Easy |
@@ -186,6 +187,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0724-find-pivot-index](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0724-find-pivot-index/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -220,6 +222,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0035-search-insert-position](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0069-sqrtx/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0074-search-a-2d-matrix) |
+| [0209-minimum-size-subarray-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
@@ -299,6 +302,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
