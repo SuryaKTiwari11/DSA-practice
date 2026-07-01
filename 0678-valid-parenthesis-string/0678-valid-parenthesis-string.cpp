@@ -1,24 +1,26 @@
 class Solution {
 public:
     bool checkValidString(string s) {
-        int maxi = 0;
-        int mini = 0;
-
-        for (auto c : s) {
-            if (c == '(') {
-                maxi++;
-                mini++;
-            } else if (c == ')') {
-                mini--;
-                maxi--;
+        int max1 = 0;
+        int min1 = 0;
+        // since asterisk can contain 3 different case
+        // we will try to carry a range
+        for (int i = 0; i < s.size(); i++) {
+            if (s[i] == '(') {
+                max1++;
+                min1++;
+            } else if (s[i] == ')') {
+                max1--;
+                min1--;
             } else {
-                maxi++;
-                mini--;
-            };
+                max1++;
+                min1--;
+            }
+        if (max1 < 0)
+            return false;
+        if (min1 < 0)
+            min1 = 0;
         }
-       return mini<0;
-        // if max1 becomes <0 it means that there are
-        // more closing brackets than opening brackets
-        // hence stop n return false
+        return min1 == 0;
     }
 };
