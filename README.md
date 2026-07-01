@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0094-binary-tree-inorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -358,4 +359,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1148-article-views-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1148-article-views-i/) | Easy |
 | [1683-invalid-tweets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
