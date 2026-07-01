@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0145-binary-tree-postorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0234-palindrome-linked-list) |
+| [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Array
@@ -162,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0118-pascals-triangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0322-coin-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0322-coin-change/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
 ## Sorting
 |  |
 | ------- |
@@ -216,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
+| [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
 | [0860-lemonade-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Binary Search
@@ -296,6 +299,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0796-rotate-string/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
