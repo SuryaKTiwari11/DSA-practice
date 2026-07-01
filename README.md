@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0930-binary-subarrays-with-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1248-count-number-of-nice-subarrays) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
@@ -139,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1004-max-consecutive-ones-iii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1539-kth-missing-positive-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1539-kth-missing-positive-number) |
 | [1732-find-the-highest-altitude](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1732-find-the-highest-altitude/) | Easy |
@@ -181,6 +183,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
 | [0846-hand-of-straights](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0846-hand-of-straights/) | Medium |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -224,6 +227,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
 | [0846-hand-of-straights](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0846-hand-of-straights/) | Medium |
 | [0860-lemonade-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0860-lemonade-change) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
