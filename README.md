@@ -144,6 +144,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0994-rotting-oranges](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1248-count-number-of-nice-subarrays) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -176,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0322-coin-change/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Sorting
 |  |
 | ------- |
@@ -202,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0994-rotting-oranges](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0994-rotting-oranges/) | Medium |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Prefix Sum
 |  |
