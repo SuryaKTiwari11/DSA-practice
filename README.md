@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0013-roman-to-integer) |
+| [0041-first-missing-positive](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0076-minimum-window-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0076-minimum-window-substring) |
@@ -114,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0031-next-permutation](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0035-search-insert-position/) | Easy |
+| [0041-first-missing-positive](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0041-first-missing-positive/) | Hard |
 | [0046-permutations](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
