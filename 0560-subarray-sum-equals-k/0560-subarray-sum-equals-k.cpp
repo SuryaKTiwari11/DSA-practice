@@ -1,17 +1,17 @@
 class Solution {
 public:
     int subarraySum(vector<int>& nums, int k) {
-        unordered_map<int, int> mp;
-        int sum = 0;
+        unordered_map<int, int> m;
         int ans = 0;
-        mp[0] = 1;
+        m[0] = 1;
+        int sum =0;
         for (auto ele : nums) {
-            sum += ele;
+             sum += ele;
             int target = sum - k;
-            if (mp.count(target))
-                ans += mp[target];
+            if (m.count(target))
+                ans += m[target];
 
-            mp[sum]++;
+            m[sum]++;
         }
         return ans;
     }
