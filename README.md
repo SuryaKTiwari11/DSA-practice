@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0424-longest-repeating-character-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0645-set-mismatch](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0645-set-mismatch) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0706-design-hashmap](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0706-design-hashmap/) | Easy |
 | [0846-hand-of-straights](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0846-hand-of-straights/) | Medium |
@@ -151,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0645-set-mismatch](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0704-binary-search/) | Easy |
 | [0706-design-hashmap](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0706-design-hashmap/) | Easy |
 | [0724-find-pivot-index](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0724-find-pivot-index/) | Easy |
@@ -218,6 +220,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
+| [0645-set-mismatch](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0645-set-mismatch) |
 | [0846-hand-of-straights](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0846-hand-of-straights/) | Medium |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
@@ -312,6 +315,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0222-count-complete-tree-nodes](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0231-power-of-two/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0645-set-mismatch](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0645-set-mismatch) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2527-find-xor-beauty-of-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 ## Math
