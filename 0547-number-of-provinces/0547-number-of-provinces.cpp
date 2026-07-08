@@ -41,8 +41,8 @@ public:
         int counter = 0;
         for (int i = 0; i < n; i++) {
             if (!visited[i]) {
-                bfs(adj, visited, i);
-                //  dfs(adj, visited, i);
+                // bfs(adj, visited, i);
+                 dfs(adj, visited, i);
                 counter++;
             }
         }
