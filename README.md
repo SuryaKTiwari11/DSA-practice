@@ -147,6 +147,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 | [0229-majority-element-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0240-search-a-2d-matrix-ii) |
@@ -241,6 +242,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0130-surrounded-regions](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0733-flood-fill](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0994-rotting-oranges/) | Medium |
@@ -429,6 +431,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0205-isomorphic-strings](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 | [0242-valid-anagram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -462,6 +465,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0046-permutations](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
+| [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -558,4 +562,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 <!---LeetCode Topics End-->
