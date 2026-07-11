@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0169-majority-element/) | Easy |
 | [0205-isomorphic-strings](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
+| [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0229-majority-element-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -425,6 +426,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0127-word-ladder](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
+| [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0242-valid-anagram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -504,6 +506,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0146-lru-cache/) | Medium |
 | [0155-min-stack](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0155-min-stack) |
+| [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0706-design-hashmap](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0706-design-hashmap/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -547,4 +550,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 <!---LeetCode Topics End-->
