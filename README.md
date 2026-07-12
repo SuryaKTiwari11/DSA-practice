@@ -306,6 +306,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0994-rotting-oranges/) | Medium |
 | [1020-number-of-enclaves](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1020-number-of-enclaves) |
@@ -413,6 +414,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0733-flood-fill](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1020-number-of-enclaves) |
@@ -510,6 +512,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1046-last-stone-weight/) | Easy |
 ## Bucket Sort
@@ -591,6 +594,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0547-number-of-provinces](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Trie
@@ -616,4 +620,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
 <!---LeetCode Topics End-->
