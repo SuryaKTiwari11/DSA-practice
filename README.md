@@ -111,6 +111,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0155-min-stack](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
+| [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -546,6 +547,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0211-design-add-and-search-words-data-structure](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0706-design-hashmap](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0706-design-hashmap/) | Easy |
+| [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
@@ -569,6 +571,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Hash Function
 | Problem Name | Difficulty |
@@ -600,6 +603,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
