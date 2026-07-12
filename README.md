@@ -301,6 +301,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0104-maximum-depth-of-binary-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0127-word-ladder](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0130-surrounded-regions) |
+| [0199-binary-tree-right-side-view](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0322-coin-change/) | Medium |
 | [0547-number-of-provinces](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0547-number-of-provinces) |
@@ -384,6 +385,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -406,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0130-surrounded-regions](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0200-number-of-islands) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -432,6 +435,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
