@@ -163,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 | [0494-target-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0494-target-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0645-set-mismatch](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0645-set-mismatch) |
@@ -210,6 +211,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0169-majority-element/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Dynamic Programming
@@ -339,6 +341,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0222-count-complete-tree-nodes](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0240-search-a-2d-matrix-ii) |
 | [0287-find-the-duplicate-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 | [0704-binary-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -536,6 +539,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -631,4 +635,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
