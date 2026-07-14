@@ -120,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Array
 |  |
@@ -490,6 +491,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2288-apply-discount-to-prices](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2288-apply-discount-to-prices/) | Medium |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -519,6 +521,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 |  |
 | ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 | [2079-watering-plants](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2105-watering-plants-ii) |
