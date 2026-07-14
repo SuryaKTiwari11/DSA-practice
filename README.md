@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0061-rotate-list/) | Medium |
 | [0075-sort-colors](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0088-merge-sorted-array/) | Easy |
@@ -108,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0020-valid-parentheses/) | Easy |
+| [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0145-binary-tree-postorder-traversal) |
@@ -130,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0035-search-insert-position/) | Easy |
 | [0041-first-missing-positive](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0041-first-missing-positive/) | Hard |
+| [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
@@ -224,6 +227,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0010-regular-expression-matching/) | Hard |
+| [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0062-unique-paths/) | Medium |
@@ -591,6 +595,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Hash Function
