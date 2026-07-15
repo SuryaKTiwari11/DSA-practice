@@ -235,6 +235,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0062-unique-paths/) | Medium |
 | [0064-minimum-path-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0070-climbing-stairs/) | Easy |
+| [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0118-pascals-triangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
@@ -382,6 +383,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0062-unique-paths/) | Medium |
 | [0069-sqrtx](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0070-climbing-stairs/) | Easy |
+| [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0189-rotate-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0231-power-of-two/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -395,6 +397,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0099-recover-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0102-binary-tree-level-order-traversal) |
@@ -445,6 +448,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0099-recover-binary-search-tree) |
 | [0101-symmetric-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0102-binary-tree-level-order-traversal) |
@@ -590,6 +594,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0099-recover-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
