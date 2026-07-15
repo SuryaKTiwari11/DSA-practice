@@ -181,6 +181,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0706-design-hashmap](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0706-design-hashmap/) | Easy |
 | [0724-find-pivot-index](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0846-hand-of-straights](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0846-hand-of-straights/) | Medium |
 | [0860-lemonade-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -245,6 +246,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0322-coin-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0322-coin-change/) | Medium |
 | [0494-target-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0494-target-sum/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
+| [0746-min-cost-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0918-maximum-sum-circular-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1277-count-square-submatrices-with-all-ones) |
