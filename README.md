@@ -244,6 +244,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0198-house-robber](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0213-house-robber-ii/) | Medium |
 | [0322-coin-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0322-coin-change/) | Medium |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0494-target-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0494-target-sum/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
 | [0746-min-cost-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -388,6 +389,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0189-rotate-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0189-rotate-array/) | Medium |
 | [0231-power-of-two](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0231-power-of-two/) | Easy |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1344-angle-between-hands-of-a-clock) |
@@ -676,4 +678,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0375-guess-number-higher-or-lower-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 <!---LeetCode Topics End-->
