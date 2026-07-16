@@ -244,6 +244,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0062-unique-paths/) | Medium |
 | [0064-minimum-path-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0118-pascals-triangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0120-triangle/) | Medium |
@@ -501,6 +502,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0038-count-and-say](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
+| [0072-edit-distance](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0127-word-ladder](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0127-word-ladder) |
