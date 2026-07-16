@@ -223,6 +223,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+| [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -326,6 +327,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1248-count-number-of-nice-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1732-find-the-highest-altitude](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
 ## Counting
 |  |
 | ------- |
@@ -568,6 +570,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2079-watering-plants](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics
 |  |
