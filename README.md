@@ -155,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0088-merge-sorted-array/) | Easy |
+| [0090-subsets-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -397,6 +398,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0029-divide-two-integers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0029-divide-two-integers/) | Medium |
 | [0078-subsets](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0136-single-number/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0231-power-of-two/) | Easy |
@@ -560,6 +562,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0046-permutations](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
+| [0090-subsets-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0090-subsets-ii) |
 | [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 | [0494-target-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0494-target-sum/) | Medium |
 ## Simulation
