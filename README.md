@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Linked List
 |  |
 | ------- |
@@ -221,6 +222,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Divide and Conquer
 |  |
@@ -331,6 +333,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -417,6 +420,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1903-largest-odd-number-in-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2527-find-xor-beauty-of-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Tree
 |  |
@@ -703,6 +707,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Number Theory
 |  |
 | ------- |
+| [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Game Theory
 |  |
