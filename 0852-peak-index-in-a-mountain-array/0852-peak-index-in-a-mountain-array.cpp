@@ -1,0 +1,23 @@
+class Solution {
+public:
+    int peakIndexInMountainArray(vector<int>& nums) {
+        int n = nums.size();
+        int low = 1;
+        int high = n - 2;
+
+        int mid = low + (high - low) / 2;
+
+        while (low <= high) {
+
+            mid = low + (high - low) / 2;
+            if (nums[mid] > nums[mid - 1] and nums[mid] > nums[mid + 1])
+                break;
+
+            else if (nums[mid] > nums[mid + 1])
+                high = mid - 1;
+            else
+                low = mid + 1;
+        }
+        return mid;
+    }
+};
