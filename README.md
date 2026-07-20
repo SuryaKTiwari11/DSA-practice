@@ -217,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1463-cherry-pickup-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1539-kth-missing-positive-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1539-kth-missing-positive-number) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1732-find-the-highest-altitude](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
@@ -281,6 +282,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1277-count-square-submatrices-with-all-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -382,6 +384,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0846-hand-of-straights](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0846-hand-of-straights/) | Medium |
 | [0860-lemonade-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0860-lemonade-change) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1903-largest-odd-number-in-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 ## Binary Search
@@ -407,6 +410,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1004-max-consecutive-ones-iii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1539-kth-missing-positive-number) |
+| [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
