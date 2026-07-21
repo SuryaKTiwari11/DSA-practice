@@ -4,8 +4,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0001-two-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0013-roman-to-integer) |
@@ -48,8 +48,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0023-merge-k-sorted-lists/) | Hard |
@@ -71,8 +71,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0005-longest-palindromic-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0015-3sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0018-4sum) |
@@ -100,8 +100,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2149-rearrange-array-elements-by-sign](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Recursion
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0010-regular-expression-matching](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0010-regular-expression-matching/) | Hard |
 | [0021-merge-two-sorted-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0025-reverse-nodes-in-k-group) |
@@ -111,8 +111,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0234-palindrome-linked-list) |
 ## Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0020-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
@@ -128,8 +128,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0001-two-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0015-3sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0015-3sum) |
@@ -181,6 +181,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0287-find-the-duplicate-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0322-coin-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
@@ -236,8 +237,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Divide and Conquer
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0053-maximum-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0053-maximum-subarray/) | Medium |
@@ -248,8 +249,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0918-maximum-sum-circular-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0005-longest-palindromic-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0010-regular-expression-matching/) | Hard |
 | [0022-generate-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0022-generate-parentheses/) | Medium |
@@ -271,6 +272,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0213-house-robber-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0213-house-robber-ii/) | Medium |
 | [0322-coin-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0322-coin-change/) | Medium |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
+| [0416-partition-equal-subset-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0494-target-sum/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
@@ -286,8 +288,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 ## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0015-3sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
@@ -310,8 +312,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Matrix
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0048-rotate-image](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0048-rotate-image/) | Medium |
 | [0064-minimum-path-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0064-minimum-path-sum/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0073-set-matrix-zeroes/) | Medium |
@@ -331,8 +333,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Prefix Sum
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -344,8 +346,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1732-find-the-highest-altitude](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
 ## Counting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0169-majority-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -355,8 +357,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Breadth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0101-symmetric-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -376,8 +378,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2596-check-knight-tour-configuration](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Greedy
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0055-jump-game](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
 | [0646-maximum-length-of-pair-chain](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0646-maximum-length-of-pair-chain) |
@@ -389,8 +391,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1903-largest-odd-number-in-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 ## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0035-search-insert-position/) | Easy |
@@ -414,8 +416,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 ## Bit Manipulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0029-divide-two-integers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0029-divide-two-integers/) | Medium |
 | [0078-subsets](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0090-subsets-ii) |
@@ -428,8 +430,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2527-find-xor-beauty-of-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 ## Math
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0013-roman-to-integer](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0029-divide-two-integers/) | Medium |
 | [0048-rotate-image](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0048-rotate-image/) | Medium |
@@ -452,8 +454,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3658-gcd-of-odd-and-even-sums](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0098-validate-binary-search-tree/) | Medium |
@@ -476,8 +478,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 ## Depth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0098-validate-binary-search-tree/) | Medium |
@@ -506,8 +508,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2596-check-knight-tour-configuration](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0098-validate-binary-search-tree/) | Medium |
@@ -530,8 +532,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 ## String
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0006-zigzag-conversion/) | Medium |
@@ -567,8 +569,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2288-apply-discount-to-prices](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2288-apply-discount-to-prices/) | Medium |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Sliding Window
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
@@ -582,8 +584,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Backtracking
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0040-combination-sum-ii) |
@@ -594,8 +596,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 | [0494-target-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0494-target-sum/) | Medium |
 ## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -606,12 +608,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Combinatorics
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0062-unique-paths](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0062-unique-paths/) | Medium |
 ## Heap (Priority Queue)
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0023-merge-k-sorted-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
@@ -620,35 +622,35 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1046-last-stone-weight/) | Easy |
 ## Bucket Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
 ## Quickselect
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0347-top-k-frequent-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Merge Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0023-merge-k-sorted-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 ## String Matching
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0796-rotate-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0796-rotate-string/) | Easy |
 ## Database
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0584-find-customer-referee](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0595-big-countries/) | Easy |
 | [1148-article-views-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1148-article-views-i/) | Easy |
 | [1683-invalid-tweets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Design
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0146-lru-cache](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0146-lru-cache/) | Medium |
 | [0155-min-stack](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0155-min-stack) |
 | [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
@@ -658,16 +660,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 ## Memoization
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0070-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0070-climbing-stairs/) | Easy |
 ## Doubly-Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0146-lru-cache](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0146-lru-cache/) | Medium |
 ## Binary Search Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0099-recover-binary-search-tree) |
@@ -679,18 +681,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1038-binary-search-tree-to-greater-sum-tree/) | Medium |
 ## Monotonic Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Hash Function
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0706-design-hashmap](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0706-design-hashmap/) | Easy |
 ## Union-Find
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0128-longest-consecutive-sequence](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0200-number-of-islands) |
@@ -700,67 +702,67 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1020-number-of-enclaves](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1020-number-of-enclaves) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0547-number-of-provinces](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0785-is-graph-bipartite) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Trie
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 ## Data Stream
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 ## Geometry
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Monotonic Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Shortest Path
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Binary Indexed Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 ## Segment Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 ## Ordered Set
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
 ## Number Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Game Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 ## Topological Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 <!---LeetCode Topics End-->
