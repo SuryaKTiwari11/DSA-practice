@@ -217,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1331-rank-transform-of-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1463-cherry-pickup-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1463-cherry-pickup-ii/) | Hard |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1539-kth-missing-positive-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1539-kth-missing-positive-number) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
@@ -310,6 +311,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -624,6 +626,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0743-network-delay-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0743-network-delay-time/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1046-last-stone-weight/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Bucket Sort
 |  |
 | ------- |
