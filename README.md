@@ -45,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Linked List
@@ -232,6 +233,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2527-find-xor-beauty-of-array/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
@@ -753,6 +755,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0493-reverse-pairs/) | Hard |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Ordered Set
 |  |
 | ------- |
