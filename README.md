@@ -79,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0018-4sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0061-rotate-list/) | Medium |
@@ -552,6 +553,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0022-generate-parentheses/) | Medium |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0038-count-and-say](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
@@ -652,6 +654,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String Matching
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0796-rotate-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0796-rotate-string/) | Easy |
 ## Database
 |  |
