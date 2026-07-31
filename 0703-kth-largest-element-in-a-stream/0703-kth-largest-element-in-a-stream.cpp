@@ -1,23 +1,22 @@
 class KthLargest {
 public:
-    priority_queue<int, vector<int>, greater<int>> gq;
+    
+    priority_queue<int, vector<int>, greater<int>> q;
     int k;
     KthLargest(int k, vector<int>& nums) {
         this->k = k;
-
         for (auto itr : nums) {
-            gq.push(itr);
-            if (gq.size() > k)
-                gq.pop();
+            q.push(itr);
+            if (q.size() > k)
+                q.pop();
         }
     }
 
     int add(int val) {
-        gq.push(val);
-        if (gq.size() > k) {
-            gq.pop();
-        }
-        return gq.top();
+        q.push(val);
+        if (q.size() > k)
+            q.pop();
+        return q.top();
     }
 };
 
