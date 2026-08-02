@@ -204,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0852-peak-index-in-a-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0860-lemonade-change](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0877-stone-game](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -286,6 +287,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
 | [0741-cherry-pickup](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0741-cherry-pickup/) | Hard |
 | [0746-min-cost-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0877-stone-game](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0877-stone-game) |
 | [0887-super-egg-drop](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0887-super-egg-drop/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -455,6 +457,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0231-power-of-two/) | Easy |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0877-stone-game](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0877-stone-game) |
 | [0887-super-egg-drop](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0887-super-egg-drop/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1248-count-number-of-nice-subarrays) |
@@ -784,6 +787,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
+| [0877-stone-game](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0877-stone-game) |
 ## Topological Sort
 |  |
 | ------- |
