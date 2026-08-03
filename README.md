@@ -666,6 +666,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0177-nth-highest-salary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0177-nth-highest-salary) |
 | [0584-find-customer-referee](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0595-big-countries/) | Easy |
+| [1068-product-sales-analysis-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1148-article-views-i/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1683-invalid-tweets/) | Easy |
