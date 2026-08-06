@@ -9,9 +9,7 @@ public:
         return product;
     }
     int smallestNumber(int n, int t) {
-        while (1) {
-            if (f(n) % t == 0)
-                return n;
+        while (f(n) % t != 0) {
             n++;
         }
         return n;
