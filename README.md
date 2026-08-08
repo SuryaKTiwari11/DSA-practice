@@ -671,6 +671,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1068-product-sales-analysis-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1148-article-views-i/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1661-average-time-of-process-per-machine](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Design
