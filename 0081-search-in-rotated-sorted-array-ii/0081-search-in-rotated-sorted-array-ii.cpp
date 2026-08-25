@@ -1,28 +1,27 @@
 class Solution {
 public:
-    bool search(vector<int>& arr, int k) {
+    bool search(vector<int>& nums, int k) {
+        int n = nums.size();
         int low = 0;
-        int n = arr.size();
         int high = n - 1;
-
         while (low <= high) {
             int mid = low + (high - low) / 2;
-            if (arr[mid] == k)
+            if (nums[mid] == k)
                 return true;
-            if (arr[low] == arr[mid] and arr[mid] == arr[high]) {
+            if (nums[low] == nums[mid] and nums[mid] == nums[high]) {
                 low++;
                 high--;
-            continue;
+                continue;
             }
-            if (arr[low] <= arr[mid]) {
-                if (arr[low] <= k and k <= arr[mid])
+            if (nums[low] <= nums[mid]) {
+                if (nums[low] <= k and k <= nums[mid])
                     high = mid - 1;
                 else
                     low = mid + 1;
             } else {
-                if (arr[mid] <= k and k <= arr[high]) {
+                if (nums[mid] <= k and k <= nums[high])
                     low = mid + 1;
-                } else
+                else
                     high = mid - 1;
             }
         }
