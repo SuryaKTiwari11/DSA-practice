@@ -45,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2301-match-substring-after-replacement) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
@@ -235,6 +236,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2105-watering-plants-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2301-match-substring-after-replacement) |
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2527-find-xor-beauty-of-array/) | Medium |
@@ -628,6 +630,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2079-watering-plants](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2079-watering-plants) |
 | [2105-watering-plants-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
