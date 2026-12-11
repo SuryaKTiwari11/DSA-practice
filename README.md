@@ -104,6 +104,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -594,6 +595,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2288-apply-discount-to-prices](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2288-apply-discount-to-prices/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2301-match-substring-after-replacement) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [3983-subsequence-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
