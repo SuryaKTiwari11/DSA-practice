@@ -248,6 +248,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Divide and Conquer
@@ -328,6 +329,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Matrix
 |  |
@@ -408,6 +410,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1903-largest-odd-number-in-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -473,6 +476,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3345-smallest-divisible-digit-product-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Tree
 |  |
