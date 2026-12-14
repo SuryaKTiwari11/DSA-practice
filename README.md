@@ -234,6 +234,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2079-watering-plants](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2079-watering-plants) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2105-watering-plants-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2105-watering-plants-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
@@ -302,6 +303,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 ## Sorting
 |  |
@@ -349,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1020-number-of-enclaves](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1020-number-of-enclaves) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1463-cherry-pickup-ii/) | Hard |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2596-check-knight-tour-configuration](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
