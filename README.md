@@ -47,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2301-match-substring-after-replacement) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -243,6 +244,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2301-match-substring-after-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2301-match-substring-after-replacement) |
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
 | [2527-find-xor-beauty-of-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2527-find-xor-beauty-of-array/) | Medium |
+| [2547-minimum-cost-to-split-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
@@ -309,6 +311,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4009-minimum-possible-maximum-waiting-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/4009-minimum-possible-maximum-waiting-time) |
@@ -385,6 +388,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0451-sort-characters-by-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0992-subarrays-with-k-different-integers) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Breadth-First Search
 |  |
