@@ -255,6 +255,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [4009-minimum-possible-maximum-waiting-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/4009-minimum-possible-maximum-waiting-time) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -310,6 +311,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [4009-minimum-possible-maximum-waiting-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/4009-minimum-possible-maximum-waiting-time) |
 ## Sorting
 |  |
 | ------- |
@@ -718,6 +720,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0070-climbing-stairs/) | Easy |
+| [4009-minimum-possible-maximum-waiting-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/4009-minimum-possible-maximum-waiting-time) |
 ## Doubly-Linked List
 |  |
 | ------- |
