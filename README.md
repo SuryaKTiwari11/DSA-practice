@@ -158,6 +158,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0056-merge-intervals/) | Medium |
 | [0064-minimum-path-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0064-minimum-path-sum/) | Medium |
+| [0068-text-justification](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0075-sort-colors/) | Medium |
@@ -594,6 +595,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0032-longest-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0038-count-and-say](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
+| [0068-text-justification](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0068-text-justification) |
 | [0072-edit-distance](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
@@ -650,6 +652,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 |  |
 | ------- |
+| [0068-text-justification](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0068-text-justification) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2043-simple-bank-system](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2043-simple-bank-system/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
