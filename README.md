@@ -250,6 +250,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 | [2965-find-missing-and-repeated-values](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -313,6 +314,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4009-minimum-possible-maximum-waiting-time](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/4009-minimum-possible-maximum-waiting-time) |
 ## Sorting
@@ -378,6 +380,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1732-find-the-highest-altitude](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3028-ant-on-the-boundary) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Counting
 |  |
 | ------- |
@@ -846,4 +849,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
