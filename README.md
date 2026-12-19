@@ -94,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0141-linked-list-cycle](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0160-intersection-of-two-linked-lists) |
+| [0165-compare-version-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0189-rotate-array/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0283-move-zeroes/) | Easy |
@@ -627,6 +628,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0076-minimum-window-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0127-word-ladder](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0127-word-ladder) |
+| [0165-compare-version-numbers](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0165-compare-version-numbers) |
 | [0179-largest-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
