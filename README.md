@@ -186,6 +186,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0162-find-peak-element/) | Medium |
 | [0169-majority-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0169-majority-element/) | Easy |
+| [0179-largest-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0200-number-of-islands) |
@@ -346,6 +347,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0169-majority-element/) | Easy |
+| [0179-largest-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0295-find-median-from-data-stream) |
@@ -443,6 +445,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0045-jump-game-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0055-jump-game/) | Medium |
 | [0135-candy](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0135-candy) |
+| [0179-largest-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0179-largest-number) |
 | [0455-assign-cookies](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0455-assign-cookies/) | Easy |
 | [0646-maximum-length-of-pair-chain](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0678-valid-parenthesis-string) |
@@ -624,6 +627,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0076-minimum-window-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0127-word-ladder](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0127-word-ladder) |
+| [0179-largest-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0205-isomorphic-strings/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
