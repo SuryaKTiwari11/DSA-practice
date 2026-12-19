@@ -121,6 +121,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0025-reverse-nodes-in-k-group](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0050-powx-n/) | Medium |
+| [0060-permutation-sequence](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0060-permutation-sequence) |
 | [0203-remove-linked-list-elements](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0231-power-of-two/) | Easy |
@@ -512,6 +513,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0029-divide-two-integers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0029-divide-two-integers/) | Medium |
 | [0048-rotate-image](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0050-powx-n/) | Medium |
+| [0060-permutation-sequence](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0062-unique-paths/) | Medium |
 | [0069-sqrtx](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0070-climbing-stairs/) | Easy |
