@@ -258,6 +258,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3695-maximize-alternating-sum-using-swaps](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3695-maximize-alternating-sum-using-swaps) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
@@ -350,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [3695-maximize-alternating-sum-using-swaps](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3695-maximize-alternating-sum-using-swaps) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Matrix
@@ -437,6 +439,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
 | [1903-largest-odd-number-in-string](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2498-frog-jump-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/2498-frog-jump-ii/) | Medium |
+| [3695-maximize-alternating-sum-using-swaps](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3695-maximize-alternating-sum-using-swaps) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
@@ -779,6 +782,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1020-number-of-enclaves) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3695-maximize-alternating-sum-using-swaps](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/3695-maximize-alternating-sum-using-swaps) |
 ## Graph Theory
 |  |
 | ------- |
