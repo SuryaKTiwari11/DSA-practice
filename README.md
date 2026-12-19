@@ -79,6 +79,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0015-3sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
@@ -142,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0004-median-of-two-sorted-arrays](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0014-longest-common-prefix](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0031-next-permutation) |
@@ -329,6 +331,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0015-3sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0056-merge-intervals/) | Medium |
