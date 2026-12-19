@@ -505,6 +505,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0029-divide-two-integers](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0029-divide-two-integers/) | Medium |
 | [0078-subsets](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0136-single-number/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0222-count-complete-tree-nodes) |
@@ -525,6 +526,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0062-unique-paths/) | Medium |
 | [0069-sqrtx](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0070-climbing-stairs/) | Easy |
+| [0089-gray-code](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0166-fraction-to-recurring-decimal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0166-fraction-to-recurring-decimal) |
 | [0189-rotate-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0189-rotate-array/) | Medium |
@@ -701,6 +703,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0046-permutations](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
+| [0089-gray-code](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0090-subsets-ii) |
 | [0212-word-search-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0212-word-search-ii/) | Hard |
 | [0494-target-sum](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0494-target-sum/) | Medium |
