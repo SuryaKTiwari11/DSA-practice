@@ -608,6 +608,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0032-longest-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0038-count-and-say](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
+| [0065-valid-number](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0065-valid-number) |
 | [0068-text-justification](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0068-text-justification) |
 | [0072-edit-distance](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0076-minimum-window-substring) |
