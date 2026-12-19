@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0032-longest-valid-parentheses](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0071-simplify-path) |
+| [0084-largest-rectangle-in-histogram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0144-binary-tree-preorder-traversal) |
@@ -180,6 +181,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0079-word-search](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0090-subsets-ii) |
@@ -803,6 +805,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0085-maximal-rectangle) |
 | [0901-online-stock-span](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -925,4 +928,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1931-painting-a-grid-with-three-different-colors](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1931-painting-a-grid-with-three-different-colors) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
