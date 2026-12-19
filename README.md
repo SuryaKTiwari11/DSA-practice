@@ -315,6 +315,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1463-cherry-pickup-ii](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1671-minimum-number-of-removals-to-make-mountain-array/) | Hard |
+| [1931-painting-a-grid-with-three-different-colors](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1931-painting-a-grid-with-three-different-colors) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/SuryaKTiwari11/DSA-practice/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/2547-minimum-cost-to-split-an-array) |
@@ -873,4 +874,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0956-tallest-billboard](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/0956-tallest-billboard) |
+## Graph Coloring
+|  |
+| ------- |
+| [1931-painting-a-grid-with-three-different-colors](https://github.com/SuryaKTiwari11/DSA-practice/tree/master/1931-painting-a-grid-with-three-different-colors) |
 <!---LeetCode Topics End-->
